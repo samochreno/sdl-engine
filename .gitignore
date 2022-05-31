@@ -1,0 +1,9 @@
+.vs/
+*.vcxproj.user
+ipch/
+/x64/
+/Debug/
+/Release/
+/*/x64/
+/*/Debug/
+/*/Release/

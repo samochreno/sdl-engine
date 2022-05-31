@@ -1,0 +1,118 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="Core">
+      <UniqueIdentifier>{93995380-89BD-4b04-88EB-625FBE52EBFB}</UniqueIdentifier>
+      <Extensions>h;hh;hpp;hxx;h++;hm;inl;inc;ipp;xsd</Extensions>
+    </Filter>
+    <Filter Include="Core\Header">
+      <UniqueIdentifier>{93a71cfc-fcb1-4f21-9264-1052ce5a72b6}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Core\Source">
+      <UniqueIdentifier>{8357a74a-5128-48e0-849b-f453ac58d6ee}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Components">
+      <UniqueIdentifier>{413b93ab-6199-41b5-86c6-5614cab0e8fe}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Components\Header">
+      <UniqueIdentifier>{cd729104-8f0f-4f42-9747-985e874cf234}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Components\Source">
+      <UniqueIdentifier>{5d8fea38-b0ed-4cf1-a4f6-7492c27538fc}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="Game.cpp">
+      <Filter>Core\Source</Filter>
+    </ClCompile>
+    <ClCompile Include="main.cpp">
+      <Filter>Core\Source</Filter>
+    </ClCompile>
+    <ClCompile Include="Entity.cpp">
+      <Filter>Core\Source</Filter>
+    </ClCompile>
+    <ClCompile Include="Vector2f.cpp">
+      <Filter>Core\Source</Filter>
+    </ClCompile>
+    <ClCompile Include="RendererWindow.cpp">
+      <Filter>Core\Source</Filter>
+    </ClCompile>
+    <ClCompile Include="Graphic.cpp">
+      <Filter>Components\Source</Filter>
+    </ClCompile>
+    <ClCompile Include="Comparator.cpp">
+      <Filter>Core\Source</Filter>
+    </ClCompile>
+    <ClCompile Include="Transform.cpp">
+      <Filter>Components\Source</Filter>
+    </ClCompile>
+    <ClCompile Include="Rigidbody.cpp">
+      <Filter>Components\Source</Filter>
+    </ClCompile>
+    <ClCompile Include="BoxCollider.cpp">
+      <Filter>Components\Source</Filter>
+    </ClCompile>
+    <ClCompile Include="Camera.cpp">
+      <Filter>Components\Source</Filter>
+    </ClCompile>
+    <ClCompile Include="Input.cpp">
+      <Filter>Core\Source</Filter>
+    </ClCompile>
+    <ClCompile Include="CameraController.cpp">
+      <Filter>Components\Source</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="Component.h">
+      <Filter>Core\Header</Filter>
+    </ClInclude>
+    <ClInclude Include="Entity.h">
+      <Filter>Core\Header</Filter>
+    </ClInclude>
+    <ClInclude Include="Game.h">
+      <Filter>Core\Header</Filter>
+    </ClInclude>
+    <ClInclude Include="Vector2f.h">
+      <Filter>Core\Header</Filter>
+    </ClInclude>
+    <ClInclude Include="RendererWindow.h">
+      <Filter>Core\Header</Filter>
+    </ClInclude>
+    <ClInclude Include="Graphic.h">
+      <Filter>Components\Header</Filter>
+    </ClInclude>
+    <ClInclude Include="Comparator.h">
+      <Filter>Core\Header</Filter>
+    </ClInclude>
+    <ClInclude Include="Transform.h">
+      <Filter>Components\Header</Filter>
+    </ClInclude>
+    <ClInclude Include="Rigidbody.h">
+      <Filter>Components\Header</Filter>
+    </ClInclude>
+    <ClInclude Include="BoxCollider.h">
+      <Filter>Components\Header</Filter>
+    </ClInclude>
+    <ClInclude Include="PhysicsFixtureData.h">
+      <Filter>Core\Header</Filter>
+    </ClInclude>
+    <ClInclude Include="Camera.h">
+      <Filter>Components\Header</Filter>
+    </ClInclude>
+    <ClInclude Include="Assert.h">
+      <Filter>Core\Header</Filter>
+    </ClInclude>
+    <ClInclude Include="Log.h">
+      <Filter>Core\Header</Filter>
+    </ClInclude>
+    <ClInclude Include="Input.h">
+      <Filter>Core\Header</Filter>
+    </ClInclude>
+    <ClInclude Include="KeyCode.h">
+      <Filter>Core\Header</Filter>
+    </ClInclude>
+    <ClInclude Include="CameraController.h">
+      <Filter>Components\Header</Filter>
+    </ClInclude>
+  </ItemGroup>
+</Project>
